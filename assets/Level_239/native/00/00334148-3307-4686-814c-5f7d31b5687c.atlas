@@ -1,0 +1,111 @@
+
+tuzi.png
+size: 1292, 251
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+1兔耳朵
+  rotate: true
+  xy: 245, 25
+  size: 73, 80
+  orig: 73, 80
+  offset: 0, 0
+  index: -1
+1前手
+  rotate: true
+  xy: 2, 15
+  size: 83, 241
+  orig: 99, 256
+  offset: 4, 15
+  index: -1
+1前腿
+  rotate: false
+  xy: 888, 110
+  size: 297, 139
+  orig: 298, 139
+  offset: 1, 0
+  index: -1
+1后手
+  rotate: true
+  xy: 722, 7
+  size: 101, 157
+  orig: 101, 157
+  offset: 0, 0
+  index: -1
+1后腿
+  rotate: false
+  xy: 2, 100
+  size: 292, 149
+  orig: 292, 149
+  offset: 0, 0
+  index: -1
+1头
+  rotate: true
+  xy: 409, 28
+  size: 70, 88
+  orig: 70, 129
+  offset: 0, 0
+  index: -1
+1躯干
+  rotate: true
+  xy: 1187, 117
+  size: 132, 103
+  orig: 132, 103
+  offset: 0, 0
+  index: -1
+2兔耳朵
+  rotate: true
+  xy: 327, 25
+  size: 73, 80
+  orig: 73, 80
+  offset: 0, 0
+  index: -1
+2前胳膊
+  rotate: true
+  xy: 1040, 20
+  size: 88, 242
+  orig: 99, 256
+  offset: 0, 14
+  index: -1
+2前腿
+  rotate: false
+  xy: 588, 110
+  size: 298, 139
+  orig: 299, 139
+  offset: 1, 0
+  index: -1
+2后手
+  rotate: true
+  xy: 881, 7
+  size: 101, 157
+  orig: 101, 157
+  offset: 0, 0
+  index: -1
+2后腿
+  rotate: false
+  xy: 296, 100
+  size: 290, 149
+  orig: 290, 149
+  offset: 0, 0
+  index: -1
+2头
+  rotate: false
+  xy: 499, 12
+  size: 69, 86
+  orig: 69, 110
+  offset: 0, 0
+  index: -1
+2躯干
+  rotate: false
+  xy: 588, 5
+  size: 132, 103
+  orig: 132, 103
+  offset: 0, 0
+  index: -1
+aixin
+  rotate: false
+  xy: 1040, 2
+  size: 39, 16
+  orig: 39, 16
+  offset: 0, 0
+  index: -1

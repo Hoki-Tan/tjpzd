@@ -1,0 +1,97 @@
+
+meishi.png
+size: 1024, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+刘海1
+  rotate: false
+  xy: 931, 307
+  size: 50, 105
+  orig: 51, 106
+  offset: 1, 1
+  index: -1
+刘海2
+  rotate: false
+  xy: 725, 161
+  size: 71, 103
+  orig: 71, 103
+  offset: 0, 0
+  index: -1
+右手
+  rotate: false
+  xy: 275, 57
+  size: 126, 448
+  orig: 126, 448
+  offset: 0, 0
+  index: -1
+吊坠
+  rotate: false
+  xy: 923, 414
+  size: 48, 91
+  orig: 48, 91
+  offset: 0, 0
+  index: -1
+头2
+  rotate: false
+  xy: 558, 326
+  size: 177, 179
+  orig: 177, 179
+  offset: 0, 0
+  index: -1
+左手
+  rotate: false
+  xy: 403, 101
+  size: 153, 404
+  orig: 153, 404
+  offset: 0, 0
+  index: -1
+身
+  rotate: false
+  xy: 2, 47
+  size: 271, 458
+  orig: 381, 458
+  offset: 110, 0
+  index: -1
+辫子1
+  rotate: false
+  xy: 864, 235
+  size: 65, 171
+  orig: 65, 176
+  offset: 0, 0
+  index: -1
+辫子2
+  rotate: false
+  xy: 558, 61
+  size: 134, 123
+  orig: 134, 123
+  offset: 0, 0
+  index: -1
+飘带1
+  rotate: false
+  xy: 737, 408
+  size: 184, 97
+  orig: 185, 97
+  offset: 0, 0
+  index: -1
+飘带2
+  rotate: false
+  xy: 737, 266
+  size: 125, 140
+  orig: 126, 141
+  offset: 1, 1
+  index: -1
+飘带3
+  rotate: false
+  xy: 2, 2
+  size: 229, 43
+  orig: 229, 43
+  offset: 0, 0
+  index: -1
+飘带4
+  rotate: false
+  xy: 558, 186
+  size: 165, 138
+  orig: 165, 138
+  offset: 0, 0
+  index: -1

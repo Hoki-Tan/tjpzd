@@ -1,0 +1,90 @@
+
+zhuzhu.png
+size: 1959, 619
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+1前胳膊
+  rotate: false
+  xy: 2, 271
+  size: 344, 346
+  orig: 344, 346
+  offset: 0, 0
+  index: -1
+1后胳膊
+  rotate: true
+  xy: 1436, 324
+  size: 293, 355
+  orig: 293, 355
+  offset: 0, 0
+  index: -1
+1头
+  rotate: false
+  xy: 1793, 441
+  size: 164, 176
+  orig: 208, 374
+  offset: 44, 198
+  index: -1
+1腿1
+  rotate: true
+  xy: 1051, 16
+  size: 305, 340
+  orig: 305, 340
+  offset: 0, 0
+  index: -1
+1腿2 拷贝
+  rotate: true
+  xy: 694, 323
+  size: 294, 369
+  orig: 294, 369
+  offset: 0, 0
+  index: -1
+1躯干
+  rotate: false
+  xy: 2, 2
+  size: 301, 267
+  orig: 301, 267
+  offset: 0, 0
+  index: -1
+2前胳膊
+  rotate: false
+  xy: 348, 271
+  size: 344, 346
+  orig: 344, 346
+  offset: 0, 0
+  index: -1
+2后胳膊
+  rotate: true
+  xy: 694, 28
+  size: 293, 355
+  orig: 293, 355
+  offset: 0, 0
+  index: -1
+2头
+  rotate: false
+  xy: 1735, 141
+  size: 169, 181
+  orig: 200, 201
+  offset: 31, 20
+  index: -1
+2腿1
+  rotate: true
+  xy: 1393, 16
+  size: 305, 340
+  orig: 305, 340
+  offset: 0, 0
+  index: -1
+2腿2
+  rotate: true
+  xy: 1065, 323
+  size: 294, 369
+  orig: 294, 369
+  offset: 0, 0
+  index: -1
+2躯干
+  rotate: false
+  xy: 305, 2
+  size: 301, 267
+  orig: 301, 267
+  offset: 0, 0
+  index: -1

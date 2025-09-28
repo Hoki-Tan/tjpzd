@@ -1,0 +1,27 @@
+
+yun.png
+size: 1277, 304
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+yun1
+  rotate: true
+  xy: 557, 2
+  size: 300, 534
+  orig: 300, 534
+  offset: 0, 0
+  index: -1
+yun2
+  rotate: true
+  xy: 1093, 2
+  size: 300, 182
+  orig: 300, 182
+  offset: 0, 0
+  index: -1
+yun3
+  rotate: true
+  xy: 2, 2
+  size: 300, 553
+  orig: 300, 553
+  offset: 0, 0
+  index: -1

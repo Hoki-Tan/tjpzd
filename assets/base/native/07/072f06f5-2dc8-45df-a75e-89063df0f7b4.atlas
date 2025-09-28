@@ -1,0 +1,62 @@
+
+近擦汗.png
+size: 359, 288
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+L头
+  rotate: false
+  xy: 239, 19
+  size: 106, 133
+  orig: 108, 135
+  offset: 1, 1
+  index: -1
+右手
+  rotate: false
+  xy: 149, 95
+  size: 39, 86
+  orig: 43, 88
+  offset: 3, 1
+  index: -1
+头
+  rotate: true
+  xy: 193, 154
+  size: 132, 164
+  orig: 132, 164
+  offset: 0, 0
+  index: -1
+左手
+  rotate: true
+  xy: 132, 13
+  size: 69, 59
+  orig: 71, 60
+  offset: 1, 1
+  index: -1
+身体
+  rotate: false
+  xy: 2, 84
+  size: 145, 202
+  orig: 151, 202
+  offset: 6, 0
+  index: -1
+阴影
+  rotate: true
+  xy: 193, 2
+  size: 150, 44
+  orig: 154, 48
+  offset: 2, 2
+  index: -1
+飘带1
+  rotate: true
+  xy: 2, 9
+  size: 73, 128
+  orig: 76, 129
+  offset: 2, 1
+  index: -1
+飘带2
+  rotate: false
+  xy: 149, 183
+  size: 41, 103
+  orig: 42, 105
+  offset: 0, 1
+  index: -1

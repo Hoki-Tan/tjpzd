@@ -1,0 +1,90 @@
+
+端茶.png
+size: 281, 477
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+右手
+  rotate: true
+  xy: 2, 4
+  size: 46, 141
+  orig: 50, 148
+  offset: 3, 7
+  index: -1
+头
+  rotate: false
+  xy: 148, 210
+  size: 130, 121
+  orig: 132, 122
+  offset: 2, 0
+  index: -1
+头发
+  rotate: true
+  xy: 2, 86
+  size: 117, 162
+  orig: 118, 164
+  offset: 1, 0
+  index: -1
+左手
+  rotate: false
+  xy: 166, 66
+  size: 86, 142
+  orig: 100, 143
+  offset: 14, 1
+  index: -1
+珠钗
+  rotate: true
+  xy: 162, 2
+  size: 62, 99
+  orig: 62, 100
+  offset: 0, 1
+  index: -1
+耳环右
+  rotate: true
+  xy: 254, 67
+  size: 15, 25
+  orig: 16, 40
+  offset: 0, 9
+  index: -1
+耳环左
+  rotate: false
+  xy: 254, 84
+  size: 19, 40
+  orig: 20, 40
+  offset: 1, 0
+  index: -1
+茶杯
+  rotate: false
+  xy: 254, 126
+  size: 22, 28
+  orig: 24, 28
+  offset: 1, 0
+  index: -1
+茶盘
+  rotate: true
+  xy: 254, 156
+  size: 52, 24
+  orig: 53, 32
+  offset: 1, 0
+  index: -1
+身体
+  rotate: false
+  xy: 2, 205
+  size: 144, 270
+  orig: 144, 271
+  offset: 0, 1
+  index: -1
+身体1
+  rotate: true
+  xy: 148, 333
+  size: 142, 130
+  orig: 142, 269
+  offset: 0, 139
+  index: -1
+阴影
+  rotate: false
+  xy: 2, 52
+  size: 158, 32
+  orig: 162, 36
+  offset: 2, 2
+  index: -1

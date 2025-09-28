@@ -1,0 +1,55 @@
+
+sheren.png
+size: 1262, 319
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+1
+  rotate: true
+  xy: 730, 79
+  size: 238, 202
+  orig: 238, 202
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 934, 56
+  size: 261, 148
+  orig: 261, 148
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 1084, 46
+  size: 176, 103
+  orig: 176, 103
+  offset: 0, 0
+  index: -1
+fox_5
+  rotate: true
+  xy: 2, 2
+  size: 315, 726
+  orig: 315, 726
+  offset: 0, 0
+  index: -1
+snake_1
+  rotate: false
+  xy: 1084, 151
+  size: 168, 166
+  orig: 168, 166
+  offset: 0, 0
+  index: -1
+snake_2
+  rotate: true
+  xy: 831, 6
+  size: 71, 46
+  orig: 71, 46
+  offset: 0, 0
+  index: -1
+snake_3
+  rotate: false
+  xy: 730, 39
+  size: 99, 38
+  orig: 99, 38
+  offset: 0, 0
+  index: -1

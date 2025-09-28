@@ -1,0 +1,27 @@
+
+wuguiren.png
+size: 628, 191
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+shen
+  rotate: false
+  xy: 2, 4
+  size: 464, 185
+  orig: 464, 185
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 468, 2
+  size: 66, 187
+  orig: 66, 187
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 536, 56
+  size: 90, 133
+  orig: 90, 133
+  offset: 0, 0
+  index: -1

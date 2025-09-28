@@ -1,0 +1,62 @@
+
+shengji.png
+size: 959, 189
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+1_0003
+  rotate: false
+  xy: 843, 6
+  size: 99, 65
+  orig: 720, 720
+  offset: 145, 302
+  index: -1
+1_0004
+  rotate: false
+  xy: 843, 73
+  size: 102, 70
+  orig: 720, 720
+  offset: 150, 298
+  index: -1
+1_0005
+  rotate: true
+  xy: 595, 12
+  size: 175, 122
+  orig: 720, 720
+  offset: 155, 303
+  index: -1
+1_0006
+  rotate: true
+  xy: 719, 43
+  size: 144, 122
+  orig: 720, 720
+  offset: 186, 311
+  index: -1
+1_0007
+  rotate: true
+  xy: 843, 145
+  size: 42, 114
+  orig: 720, 720
+  offset: 197, 320
+  index: -1
+1_0008
+  rotate: true
+  xy: 735, 13
+  size: 28, 47
+  orig: 720, 720
+  offset: 200, 385
+  index: -1
+1_0009
+  rotate: false
+  xy: 719, 8
+  size: 14, 33
+  orig: 720, 720
+  offset: 208, 396
+  index: -1
+2
+  rotate: false
+  xy: 2, 2
+  size: 591, 185
+  orig: 720, 1280
+  offset: 93, 550
+  index: -1

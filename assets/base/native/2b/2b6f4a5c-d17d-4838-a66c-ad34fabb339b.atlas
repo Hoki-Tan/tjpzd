@@ -1,0 +1,27 @@
+
+skeleton.png
+size: 648, 484
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+quan1
+  rotate: true
+  xy: 2, 2
+  size: 480, 492
+  orig: 512, 512
+  offset: 25, 10
+  index: -1
+光点
+  rotate: false
+  xy: 496, 331
+  size: 150, 151
+  orig: 161, 161
+  offset: 6, 5
+  index: -1
+星1
+  rotate: false
+  xy: 496, 182
+  size: 147, 147
+  orig: 150, 151
+  offset: 3, 4
+  index: -1

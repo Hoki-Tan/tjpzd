@@ -1,0 +1,118 @@
+
+化妆角色1.png
+size: 1988, 1411
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+刘海1
+  rotate: true
+  xy: 1443, 398
+  size: 114, 152
+  orig: 114, 152
+  offset: 0, 0
+  index: -1
+刘海2
+  rotate: true
+  xy: 1597, 446
+  size: 66, 169
+  orig: 67, 169
+  offset: 0, 0
+  index: -1
+右手
+  rotate: true
+  xy: 1067, 53
+  size: 323, 870
+  orig: 323, 870
+  offset: 0, 0
+  index: -1
+吊穗
+  rotate: false
+  xy: 1368, 412
+  size: 73, 271
+  orig: 73, 271
+  offset: 0, 0
+  index: -1
+头
+  rotate: false
+  xy: 1058, 420
+  size: 203, 263
+  orig: 203, 263
+  offset: 0, 0
+  index: -1
+头发1
+  rotate: false
+  xy: 1949, 1075
+  size: 37, 334
+  orig: 37, 336
+  offset: 0, 2
+  index: -1
+头发2
+  rotate: false
+  xy: 1263, 438
+  size: 103, 245
+  orig: 103, 249
+  offset: 0, 3
+  index: -1
+头发后
+  rotate: false
+  xy: 868, 334
+  size: 188, 349
+  orig: 194, 360
+  offset: 0, 0
+  index: -1
+头饰
+  rotate: false
+  xy: 868, 238
+  size: 91, 94
+  orig: 91, 94
+  offset: 0, 0
+  index: -1
+头饰1
+  rotate: true
+  xy: 1067, 13
+  size: 38, 131
+  orig: 38, 131
+  offset: 0, 0
+  index: -1
+头饰2
+  rotate: false
+  xy: 1949, 977
+  size: 30, 96
+  orig: 30, 96
+  offset: 0, 0
+  index: -1
+左手
+  rotate: true
+  xy: 2, 238
+  size: 445, 864
+  orig: 445, 864
+  offset: 0, 0
+  index: -1
+身体
+  rotate: true
+  xy: 2, 685
+  size: 724, 1475
+  orig: 724, 1475
+  offset: 0, 0
+  index: -1
+飘带1
+  rotate: false
+  xy: 1479, 514
+  size: 349, 895
+  orig: 349, 895
+  offset: 0, 0
+  index: -1
+飘带2
+  rotate: false
+  xy: 1830, 378
+  size: 117, 1031
+  orig: 117, 1031
+  offset: 0, 0
+  index: -1
+飘带3
+  rotate: true
+  xy: 2, 2
+  size: 234, 1063
+  orig: 234, 1063
+  offset: 0, 0
+  index: -1

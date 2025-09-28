@@ -1,0 +1,90 @@
+
+助理1.png
+size: 783, 144
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+发夹
+  rotate: false
+  xy: 2, 7
+  size: 127, 37
+  orig: 129, 39
+  offset: 1, 1
+  index: -1
+右手
+  rotate: false
+  xy: 715, 6
+  size: 66, 56
+  orig: 68, 57
+  offset: 1, 1
+  index: -1
+头
+  rotate: false
+  xy: 531, 10
+  size: 132, 132
+  orig: 140, 148
+  offset: 8, 16
+  index: -1
+头1
+  rotate: true
+  xy: 381, 2
+  size: 140, 148
+  orig: 140, 148
+  offset: 0, 0
+  index: -1
+头发
+  rotate: true
+  xy: 2, 46
+  size: 96, 205
+  orig: 96, 205
+  offset: 0, 0
+  index: -1
+头发1
+  rotate: false
+  xy: 715, 64
+  size: 48, 78
+  orig: 50, 79
+  offset: 0, 1
+  index: -1
+左手
+  rotate: true
+  xy: 301, 8
+  size: 38, 66
+  orig: 39, 67
+  offset: 0, 1
+  index: -1
+扇子
+  rotate: false
+  xy: 665, 14
+  size: 48, 128
+  orig: 48, 128
+  offset: 0, 0
+  index: -1
+穗子
+  rotate: false
+  xy: 765, 90
+  size: 16, 52
+  orig: 23, 61
+  offset: 1, 7
+  index: -1
+身体
+  rotate: true
+  xy: 209, 48
+  size: 94, 170
+  orig: 105, 170
+  offset: 0, 0
+  index: -1
+飘带1
+  rotate: true
+  xy: 211, 27
+  size: 19, 88
+  orig: 38, 91
+  offset: 2, 1
+  index: -1
+飘带2
+  rotate: true
+  xy: 131, 15
+  size: 29, 78
+  orig: 31, 80
+  offset: 0, 1
+  index: -1

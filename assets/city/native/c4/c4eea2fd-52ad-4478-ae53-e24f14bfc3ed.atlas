@@ -1,0 +1,188 @@
+
+化妆角色2.png
+size: 1931, 419
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+刘海1
+  rotate: true
+  xy: 195, 12
+  size: 57, 98
+  orig: 57, 98
+  offset: 0, 0
+  index: -1
+刘海2
+  rotate: true
+  xy: 1195, 138
+  size: 53, 96
+  orig: 53, 97
+  offset: 0, 0
+  index: -1
+刘海3
+  rotate: true
+  xy: 1413, 129
+  size: 41, 51
+  orig: 41, 51
+  offset: 0, 0
+  index: -1
+刘海4
+  rotate: false
+  xy: 1134, 135
+  size: 30, 56
+  orig: 30, 56
+  offset: 0, 0
+  index: -1
+刘海5
+  rotate: false
+  xy: 1166, 136
+  size: 27, 55
+  orig: 41, 55
+  offset: 14, 0
+  index: -1
+前布
+  rotate: true
+  xy: 497, 12
+  size: 96, 447
+  orig: 96, 447
+  offset: 0, 0
+  index: -1
+右手
+  rotate: true
+  xy: 521, 128
+  size: 289, 611
+  orig: 289, 611
+  offset: 0, 0
+  index: -1
+右腿
+  rotate: true
+  xy: 1286, 225
+  size: 192, 484
+  orig: 192, 484
+  offset: 0, 0
+  index: -1
+头
+  rotate: false
+  xy: 946, 2
+  size: 115, 124
+  orig: 118, 124
+  offset: 1, 0
+  index: -1
+头发
+  rotate: true
+  xy: 1726, 43
+  size: 180, 185
+  orig: 180, 186
+  offset: 0, 0
+  index: -1
+头发1
+  rotate: true
+  xy: 1293, 130
+  size: 93, 118
+  orig: 94, 118
+  offset: 0, 0
+  index: -1
+头发2
+  rotate: true
+  xy: 1413, 172
+  size: 51, 173
+  orig: 51, 175
+  offset: 0, 1
+  index: -1
+头饰
+  rotate: false
+  xy: 295, 8
+  size: 55, 73
+  orig: 55, 73
+  offset: 0, 0
+  index: -1
+头饰1
+  rotate: false
+  xy: 352, 10
+  size: 56, 71
+  orig: 56, 72
+  offset: 0, 0
+  index: -1
+左手
+  rotate: false
+  xy: 2, 24
+  size: 129, 393
+  orig: 129, 393
+  offset: 0, 0
+  index: -1
+左腿
+  rotate: true
+  xy: 1063, 4
+  size: 122, 538
+  orig: 122, 538
+  offset: 0, 0
+  index: -1
+挂坠
+  rotate: false
+  xy: 133, 7
+  size: 60, 62
+  orig: 60, 62
+  offset: 0, 0
+  index: -1
+耳饰1
+  rotate: true
+  xy: 33, 4
+  size: 18, 29
+  orig: 18, 29
+  offset: 0, 0
+  index: -1
+耳饰2
+  rotate: true
+  xy: 2, 2
+  size: 20, 29
+  orig: 20, 29
+  offset: 0, 0
+  index: -1
+衣摆1
+  rotate: false
+  xy: 1772, 279
+  size: 157, 138
+  orig: 157, 138
+  offset: 0, 0
+  index: -1
+衣摆2
+  rotate: false
+  xy: 1603, 33
+  size: 121, 190
+  orig: 121, 190
+  offset: 0, 0
+  index: -1
+衣摆3
+  rotate: false
+  xy: 1134, 193
+  size: 150, 224
+  orig: 150, 224
+  offset: 0, 0
+  index: -1
+身体
+  rotate: false
+  xy: 357, 110
+  size: 162, 307
+  orig: 162, 307
+  offset: 0, 0
+  index: -1
+阴影
+  rotate: true
+  xy: 133, 71
+  size: 346, 72
+  orig: 352, 78
+  offset: 3, 3
+  index: -1
+飘带
+  rotate: false
+  xy: 207, 83
+  size: 148, 334
+  orig: 148, 334
+  offset: 0, 0
+  index: -1
+飘带1
+  rotate: false
+  xy: 410, 4
+  size: 85, 104
+  orig: 85, 105
+  offset: 0, 1
+  index: -1

@@ -1,0 +1,13 @@
+
+食肆.png
+size: 32, 123
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+灯笼
+  rotate: false
+  xy: 2, 2
+  size: 28, 119
+  orig: 51, 137
+  offset: 23, 18
+  index: -1

@@ -1,0 +1,55 @@
+
+ui_chenggong.png
+size: 680, 174
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+guangdian01
+  rotate: false
+  xy: 595, 34
+  size: 42, 42
+  orig: 50, 50
+  offset: 4, 4
+  index: -1
+guangdian03
+  rotate: false
+  xy: 639, 36
+  size: 39, 40
+  orig: 45, 45
+  offset: 3, 2
+  index: -1
+guangdian04
+  rotate: true
+  xy: 460, 2
+  size: 170, 133
+  orig: 200, 156
+  offset: 14, 11
+  index: -1
+guangdian06
+  rotate: false
+  xy: 296, 6
+  size: 162, 166
+  orig: 200, 200
+  offset: 19, 18
+  index: -1
+guangxian03
+  rotate: false
+  xy: 2, 3
+  size: 292, 169
+  orig: 300, 169
+  offset: 4, 0
+  index: -1
+guangzhu01
+  rotate: true
+  xy: 595, 78
+  size: 94, 62
+  orig: 103, 80
+  offset: 7, 9
+  index: -1
+xingxing02
+  rotate: false
+  xy: 595, 9
+  size: 22, 23
+  orig: 30, 30
+  offset: 4, 3
+  index: -1

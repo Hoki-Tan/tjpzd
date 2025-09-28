@@ -1,0 +1,132 @@
+
+美食角色1.png
+size: 1050, 539
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+刘海1
+  rotate: false
+  xy: 772, 26
+  size: 70, 69
+  orig: 71, 69
+  offset: 0, 0
+  index: -1
+刘海2
+  rotate: true
+  xy: 844, 24
+  size: 42, 89
+  orig: 43, 89
+  offset: 0, 0
+  index: -1
+右手
+  rotate: false
+  xy: 2, 2
+  size: 254, 360
+  orig: 254, 360
+  offset: 0, 0
+  index: -1
+头
+  rotate: false
+  xy: 747, 97
+  size: 105, 132
+  orig: 106, 133
+  offset: 0, 1
+  index: -1
+头饰
+  rotate: true
+  xy: 854, 68
+  size: 36, 92
+  orig: 36, 92
+  offset: 0, 0
+  index: -1
+左小臂
+  rotate: false
+  xy: 854, 106
+  size: 111, 84
+  orig: 111, 84
+  offset: 0, 0
+  index: -1
+左手
+  rotate: false
+  xy: 747, 231
+  size: 152, 131
+  orig: 152, 138
+  offset: 0, 0
+  index: -1
+左臂
+  rotate: false
+  xy: 443, 30
+  size: 139, 332
+  orig: 139, 332
+  offset: 0, 0
+  index: -1
+穗子
+  rotate: true
+  xy: 584, 26
+  size: 61, 186
+  orig: 61, 186
+  offset: 0, 0
+  index: -1
+穗子1
+  rotate: false
+  xy: 901, 192
+  size: 76, 170
+  orig: 76, 170
+  offset: 0, 0
+  index: -1
+耳饰
+  rotate: true
+  xy: 258, 2
+  size: 25, 82
+  orig: 26, 82
+  offset: 0, 0
+  index: -1
+胸口穗
+  rotate: true
+  xy: 854, 192
+  size: 37, 38
+  orig: 37, 38
+  offset: 0, 0
+  index: -1
+腰坠
+  rotate: false
+  xy: 967, 19
+  size: 58, 168
+  orig: 58, 168
+  offset: 0, 0
+  index: -1
+腿
+  rotate: true
+  xy: 2, 364
+  size: 173, 577
+  orig: 173, 577
+  offset: 0, 0
+  index: -1
+裙子
+  rotate: true
+  xy: 581, 364
+  size: 173, 437
+  orig: 173, 437
+  offset: 0, 0
+  index: -1
+裙子1
+  rotate: false
+  xy: 258, 29
+  size: 183, 333
+  orig: 183, 345
+  offset: 0, 12
+  index: -1
+身体
+  rotate: false
+  xy: 584, 89
+  size: 161, 273
+  orig: 161, 273
+  offset: 0, 0
+  index: -1
+麻花辫
+  rotate: false
+  xy: 979, 189
+  size: 69, 173
+  orig: 70, 173
+  offset: 0, 0
+  index: -1

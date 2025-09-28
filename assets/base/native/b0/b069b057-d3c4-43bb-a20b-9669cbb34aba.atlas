@@ -1,0 +1,41 @@
+
+大壮头像.png
+size: 167, 149
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+嘴巴1
+  rotate: true
+  xy: 155, 90
+  size: 14, 4
+  orig: 16, 6
+  offset: 1, 1
+  index: -1
+嘴巴2
+  rotate: true
+  xy: 155, 106
+  size: 16, 6
+  orig: 16, 6
+  offset: 0, 0
+  index: -1
+大壮
+  rotate: false
+  xy: 2, 2
+  size: 151, 145
+  orig: 153, 147
+  offset: 1, 1
+  index: -1
+眼睛1
+  rotate: false
+  xy: 155, 137
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+眼睛2
+  rotate: true
+  xy: 155, 124
+  size: 11, 9
+  orig: 11, 9
+  offset: 0, 0
+  index: -1

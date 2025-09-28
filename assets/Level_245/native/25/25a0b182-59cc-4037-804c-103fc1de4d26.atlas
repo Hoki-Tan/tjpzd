@@ -1,0 +1,20 @@
+
+skeleton.png
+size: 358, 971
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+tui
+  rotate: false
+  xy: 180, 3
+  size: 176, 966
+  orig: 176, 967
+  offset: 0, 1
+  index: -1
+tui - 副本
+  rotate: false
+  xy: 2, 2
+  size: 176, 967
+  orig: 176, 967
+  offset: 0, 0
+  index: -1

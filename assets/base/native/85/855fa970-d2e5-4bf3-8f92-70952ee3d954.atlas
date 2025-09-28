@@ -1,0 +1,76 @@
+
+助理5.png
+size: 578, 270
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+刘海1
+  rotate: true
+  xy: 469, 27
+  size: 58, 66
+  orig: 61, 67
+  offset: 0, 1
+  index: -1
+刘海2
+  rotate: true
+  xy: 178, 5
+  size: 65, 66
+  orig: 65, 67
+  offset: 0, 0
+  index: -1
+右手
+  rotate: true
+  xy: 2, 6
+  size: 64, 174
+  orig: 68, 179
+  offset: 2, 5
+  index: -1
+右手1
+  rotate: true
+  xy: 343, 13
+  size: 108, 124
+  orig: 111, 129
+  offset: 3, 2
+  index: -1
+头
+  rotate: true
+  xy: 262, 139
+  size: 129, 138
+  orig: 130, 138
+  offset: 1, 0
+  index: -1
+头发
+  rotate: false
+  xy: 402, 123
+  size: 127, 145
+  orig: 136, 146
+  offset: 9, 0
+  index: -1
+左手
+  rotate: false
+  xy: 262, 2
+  size: 79, 135
+  orig: 79, 136
+  offset: 0, 1
+  index: -1
+点心
+  rotate: false
+  xy: 469, 94
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1
+身体
+  rotate: true
+  xy: 2, 72
+  size: 196, 258
+  orig: 211, 258
+  offset: 15, 0
+  index: -1
+阴影
+  rotate: true
+  xy: 531, 87
+  size: 181, 45
+  orig: 185, 49
+  offset: 2, 2
+  index: -1

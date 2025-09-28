@@ -1,0 +1,104 @@
+
+助理4_1.png
+size: 274, 483
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+刘海1
+  rotate: true
+  xy: 167, 222
+  size: 55, 88
+  orig: 78, 90
+  offset: 0, 2
+  index: -1
+刘海2
+  rotate: true
+  xy: 185, 279
+  size: 52, 82
+  orig: 54, 83
+  offset: 1, 1
+  index: -1
+发饰1
+  rotate: true
+  xy: 2, 301
+  size: 30, 181
+  orig: 32, 181
+  offset: 1, 0
+  index: -1
+发饰2
+  rotate: true
+  xy: 2, 264
+  size: 35, 163
+  orig: 35, 163
+  offset: 0, 0
+  index: -1
+右手
+  rotate: true
+  xy: 145, 106
+  size: 73, 120
+  orig: 74, 121
+  offset: 0, 1
+  index: -1
+右手1
+  rotate: true
+  xy: 133, 36
+  size: 68, 119
+  orig: 71, 121
+  offset: 1, 1
+  index: -1
+头1
+  rotate: true
+  xy: 2, 138
+  size: 124, 141
+  orig: 125, 147
+  offset: 1, 6
+  index: -1
+左手
+  rotate: true
+  xy: 2, 68
+  size: 68, 129
+  orig: 68, 129
+  offset: 0, 0
+  index: -1
+左手1
+  rotate: true
+  xy: 2, 2
+  size: 64, 107
+  orig: 69, 126
+  offset: 2, 1
+  index: -1
+腰带1
+  rotate: true
+  xy: 111, 11
+  size: 23, 51
+  orig: 24, 51
+  offset: 1, 0
+  index: -1
+腰带2
+  rotate: true
+  xy: 164, 12
+  size: 22, 51
+  orig: 22, 52
+  offset: 0, 0
+  index: -1
+腰带3
+  rotate: true
+  xy: 145, 181
+  size: 39, 126
+  orig: 39, 127
+  offset: 0, 1
+  index: -1
+身体
+  rotate: true
+  xy: 2, 333
+  size: 148, 230
+  orig: 148, 253
+  offset: 0, 23
+  index: -1
+阴影
+  rotate: true
+  xy: 234, 333
+  size: 148, 38
+  orig: 152, 42
+  offset: 2, 2
+  index: -1

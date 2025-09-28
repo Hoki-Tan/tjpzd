@@ -1,0 +1,34 @@
+
+haitun.png
+size: 1534, 643
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+白海豚精
+  rotate: false
+  xy: 2, 2
+  size: 752, 639
+  orig: 752, 639
+  offset: 0, 0
+  index: -1
+白项圈
+  rotate: true
+  xy: 1510, 598
+  size: 43, 22
+  orig: 43, 22
+  offset: 0, 0
+  index: -1
+粉海豚精
+  rotate: false
+  xy: 756, 2
+  size: 752, 639
+  orig: 752, 639
+  offset: 0, 0
+  index: -1
+粉项圈
+  rotate: true
+  xy: 1510, 554
+  size: 42, 21
+  orig: 42, 21
+  offset: 0, 0
+  index: -1
